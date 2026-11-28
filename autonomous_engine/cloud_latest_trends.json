@@ -15,9 +15,9 @@
       "leonida",
       "open world"
     ],
-    "viral_score": 91.2,
+    "viral_score": 86.2,
     "score_breakdown": {
-      "recency": 20.0,
+      "recency": 15.0,
       "keyword_impact": 35.0,
       "source_authority": 21.25,
       "brazilian_fit": 15.0
@@ -56,6 +56,84 @@
     "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
     "status": "analyzed",
     "thumbnail": "https://i.ytimg.com/vi/Y3tU0mXzto0/hqdefault.jpg"
+  },
+  {
+    "id": "4017c7dea3188207",
+    "title": "Cloudsphere - Official Gameplay Trailer",
+    "url": "https://www.youtube.com/watch?v=KLGVvtyP4GM",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-11-28T22:00:29+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer",
+      "gameplay"
+    ],
+    "viral_score": 79.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 18.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/KLGVvtyP4GM/hqdefault.jpg"
+  },
+  {
+    "id": "f154c238bafe9607",
+    "title": "Froggy Brews - Official Gameplay Trailer",
+    "url": "https://www.youtube.com/watch?v=SF6YCAq9-k0",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-11-28T21:00:00+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer",
+      "gameplay"
+    ],
+    "viral_score": 79.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 18.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/SF6YCAq9-k0/hqdefault.jpg"
+  },
+  {
+    "id": "7aea23676efa198f",
+    "title": "Sally Face 2 - Official Gameplay Trailer",
+    "url": "https://www.youtube.com/watch?v=BviGH-opelc",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-11-28T20:00:12+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer",
+      "gameplay"
+    ],
+    "viral_score": 79.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 18.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/BviGH-opelc/hqdefault.jpg"
   },
   {
     "id": "d66b47bffceb9578",
@@ -139,13 +217,13 @@
     "thumbnail": "https://i.ytimg.com/vi/rIe4kTAHV6c/hqdefault.jpg"
   },
   {
-    "id": "995a17fdf445deb5",
-    "title": "Abelina - Official Demo Launch Trailer",
-    "url": "https://www.youtube.com/watch?v=qqnhdo_7_x4",
+    "id": "74855f04f07b508d",
+    "title": "Fortnite - Official Out of Time End Event Teaser Trailer",
+    "url": "https://www.youtube.com/watch?v=ueEqvslR-CE",
     "platform": "youtube",
     "author": "IGN",
     "source_name": "IGN Games Feed",
-    "published_at": "2026-11-27T23:00:17+00:00",
+    "published_at": "2026-11-28T20:24:03+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
       "trailer"
@@ -161,41 +239,16 @@
     "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/qqnhdo_7_x4/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/ueEqvslR-CE/hqdefault.jpg"
   },
   {
-    "id": "caba980ae772f734",
-    "title": "GTA 6: Can You Get Six Stars With Just One Bullet?",
-    "url": "https://www.youtube.com/watch?v=JZmmq3CS5Jo",
+    "id": "fcb398d9e6c59d9a",
+    "title": "Fortnite - Official Doki Doki Literature Club Trailer",
+    "url": "https://www.youtube.com/watch?v=veloNozW4yM",
     "platform": "youtube",
     "author": "IGN",
     "source_name": "IGN Games Feed",
-    "published_at": "2026-11-27T17:15:02+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "gta 6"
-    ],
-    "viral_score": 71.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 15.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 10.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
-    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/JZmmq3CS5Jo/hqdefault.jpg"
-  },
-  {
-    "id": "f31df5c986cb5fc9",
-    "title": "Hollow Knight: Silksong - Sea of Sorrow Official Launch Trailer",
-    "url": "https://www.youtube.com/watch?v=fOTW--8WKp8",
-    "platform": "youtube",
-    "author": "GameSpot",
-    "source_name": "GameSpot",
-    "published_at": "2026-11-27T17:59:10+00:00",
+    "published_at": "2026-11-28T17:00:26+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
       "trailer"
@@ -211,7 +264,34 @@
     "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/fOTW--8WKp8/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/veloNozW4yM/hqdefault.jpg"
+  },
+  {
+    "id": "cd80d100c73a63e9",
+    "title": "Warframe - Official Kullervo Prime Access Trailer",
+    "url": "https://www.youtube.com/watch?v=eSZadpO456k",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-11-28T16:30:36+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer",
+      "ps5",
+      "xbox"
+    ],
+    "viral_score": 71.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 10.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/eSZadpO456k/hqdefault.jpg"
   },
   {
     "id": "774cd3161eb8789e",
@@ -293,40 +373,13 @@
     "thumbnail": "https://i.ytimg.com/vi/kxao4SnZDFg/hqdefault.jpg"
   },
   {
-    "id": "8a05275ea8d637bc",
-    "title": "Metal Slug Ultimate Collection - Official Metal Slug 3, 4 & 5 Story Recap Trailer",
-    "url": "https://www.youtube.com/watch?v=fb7PbrzyoMg",
+    "id": "f31df5c986cb5fc9",
+    "title": "Hollow Knight: Silksong - Sea of Sorrow Official Launch Trailer",
+    "url": "https://www.youtube.com/watch?v=fOTW--8WKp8",
     "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-11-27T16:01:20+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer",
-      "ps5",
-      "xbox"
-    ],
-    "viral_score": 66.2,
-    "score_breakdown": {
-      "recency": 20.0,
-      "keyword_impact": 10.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "MEDIUM",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/fb7PbrzyoMg/hqdefault.jpg"
-  },
-  {
-    "id": "7387d0c091f7a171",
-    "title": "Hollow Knight Silksong - Official Sea of Sorrow Launch Trailer",
-    "url": "https://www.youtube.com/watch?v=7taWbwwM-mI",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-11-27T15:40:24+00:00",
+    "author": "GameSpot",
+    "source_name": "GameSpot",
+    "published_at": "2026-11-27T17:59:10+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
       "trailer"
@@ -342,7 +395,7 @@
     "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/7taWbwwM-mI/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/fOTW--8WKp8/hqdefault.jpg"
   },
   {
     "id": "9617dee54e56d4ab",
@@ -406,9 +459,9 @@
     "niche_tags": [
       "gta 6"
     ],
-    "viral_score": 66.2,
+    "viral_score": 61.2,
     "score_breakdown": {
-      "recency": 20.0,
+      "recency": 15.0,
       "keyword_impact": 15.0,
       "source_authority": 21.25,
       "brazilian_fit": 10.0
