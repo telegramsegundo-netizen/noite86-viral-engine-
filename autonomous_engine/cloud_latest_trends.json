@@ -58,6 +58,33 @@
     "thumbnail": "https://i.ytimg.com/vi/Y3tU0mXzto0/hqdefault.jpg"
   },
   {
+    "id": "1702e296319a31a5",
+    "title": "GTA 6: 11 Things You Didn't Know You Could Do",
+    "url": "https://www.youtube.com/watch?v=I7mNZv36mrQ",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-11-29T14:00:12+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "gta 6",
+      "lucia",
+      "jason"
+    ],
+    "viral_score": 79.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 23.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 10.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
+    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/I7mNZv36mrQ/hqdefault.jpg"
+  },
+  {
     "id": "4017c7dea3188207",
     "title": "Cloudsphere - Official Gameplay Trailer",
     "url": "https://www.youtube.com/watch?v=KLGVvtyP4GM",
@@ -434,9 +461,9 @@
     "niche_tags": [
       "gta 6"
     ],
-    "viral_score": 66.2,
+    "viral_score": 61.2,
     "score_breakdown": {
-      "recency": 20.0,
+      "recency": 15.0,
       "keyword_impact": 15.0,
       "source_authority": 21.25,
       "brazilian_fit": 10.0
