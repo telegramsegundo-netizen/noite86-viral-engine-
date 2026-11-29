@@ -58,6 +58,32 @@
     "thumbnail": "https://i.ytimg.com/vi/Y3tU0mXzto0/hqdefault.jpg"
   },
   {
+    "id": "71fb7c7065b5f410",
+    "title": "Eldritch Empathy - Official Gameplay Trailer",
+    "url": "https://www.youtube.com/watch?v=roKSI7oz0Eg",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-11-29T15:00:23+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer",
+      "gameplay"
+    ],
+    "viral_score": 79.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 18.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/roKSI7oz0Eg/hqdefault.jpg"
+  },
+  {
     "id": "1702e296319a31a5",
     "title": "GTA 6: 11 Things You Didn't Know You Could Do",
     "url": "https://www.youtube.com/watch?v=I7mNZv36mrQ",
@@ -97,9 +123,9 @@
       "trailer",
       "gameplay"
     ],
-    "viral_score": 79.2,
+    "viral_score": 74.2,
     "score_breakdown": {
-      "recency": 25.0,
+      "recency": 20.0,
       "keyword_impact": 18.0,
       "source_authority": 21.25,
       "brazilian_fit": 15.0
@@ -111,149 +137,17 @@
     "thumbnail": "https://i.ytimg.com/vi/KLGVvtyP4GM/hqdefault.jpg"
   },
   {
-    "id": "f154c238bafe9607",
-    "title": "Froggy Brews - Official Gameplay Trailer",
-    "url": "https://www.youtube.com/watch?v=SF6YCAq9-k0",
+    "id": "8a85207eb58986d3",
+    "title": "Vindictus: Defying Fate - Official Fiona Character Story Trailer",
+    "url": "https://www.youtube.com/watch?v=hmvyi48WAZA",
     "platform": "youtube",
     "author": "IGN",
     "source_name": "IGN Games Feed",
-    "published_at": "2026-11-28T21:00:00+00:00",
+    "published_at": "2026-11-29T22:00:20+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
       "trailer",
-      "gameplay"
-    ],
-    "viral_score": 79.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 18.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/SF6YCAq9-k0/hqdefault.jpg"
-  },
-  {
-    "id": "7aea23676efa198f",
-    "title": "Sally Face 2 - Official Gameplay Trailer",
-    "url": "https://www.youtube.com/watch?v=BviGH-opelc",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-11-28T20:00:12+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer",
-      "gameplay"
-    ],
-    "viral_score": 79.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 18.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/BviGH-opelc/hqdefault.jpg"
-  },
-  {
-    "id": "d66b47bffceb9578",
-    "title": "Warframe: Tau - Official Gameplay Trailer",
-    "url": "https://www.youtube.com/watch?v=Rqf2n8HpzqA",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-11-28T16:00:01+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer",
-      "gameplay",
-      "ps5",
-      "xbox"
-    ],
-    "viral_score": 79.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 18.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/Rqf2n8HpzqA/hqdefault.jpg"
-  },
-  {
-    "id": "94c350fa71c1bc57",
-    "title": "How a GTA 6 NPC Picking Up Poop Became My Nemesis",
-    "url": "https://www.youtube.com/watch?v=TKzrTz7CUM4",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-11-28T15:00:21+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "gta 6",
-      "rockstar",
-      "open world"
-    ],
-    "viral_score": 79.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 23.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 10.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
-    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/TKzrTz7CUM4/hqdefault.jpg"
-  },
-  {
-    "id": "50960d1080b14085",
-    "title": "Foxhole - Official Engines of War Release Date Trailer",
-    "url": "https://www.youtube.com/watch?v=rIe4kTAHV6c",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-11-28T15:00:11+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer",
-      "release date"
-    ],
-    "viral_score": 78.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 17.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/rIe4kTAHV6c/hqdefault.jpg"
-  },
-  {
-    "id": "74855f04f07b508d",
-    "title": "Fortnite - Official Out of Time End Event Teaser Trailer",
-    "url": "https://www.youtube.com/watch?v=ueEqvslR-CE",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-11-28T20:24:03+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer"
+      "ps5"
     ],
     "viral_score": 71.2,
     "score_breakdown": {
@@ -266,41 +160,16 @@
     "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/ueEqvslR-CE/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/hmvyi48WAZA/hqdefault.jpg"
   },
   {
-    "id": "fcb398d9e6c59d9a",
-    "title": "Fortnite - Official Doki Doki Literature Club Trailer",
-    "url": "https://www.youtube.com/watch?v=veloNozW4yM",
+    "id": "db81e75fef2a2acb",
+    "title": "Fatal Fury: City of the Wolves - Official Season 4 Announcement Trailer",
+    "url": "https://www.youtube.com/watch?v=bPPapAmMjwk",
     "platform": "youtube",
     "author": "IGN",
     "source_name": "IGN Games Feed",
-    "published_at": "2026-11-28T17:00:26+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer"
-    ],
-    "viral_score": 71.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 10.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/veloNozW4yM/hqdefault.jpg"
-  },
-  {
-    "id": "cd80d100c73a63e9",
-    "title": "Warframe - Official Kullervo Prime Access Trailer",
-    "url": "https://www.youtube.com/watch?v=eSZadpO456k",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-11-28T16:30:36+00:00",
+    "published_at": "2026-11-29T18:38:05+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
       "trailer",
@@ -318,7 +187,84 @@
     "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/eSZadpO456k/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/bPPapAmMjwk/hqdefault.jpg"
+  },
+  {
+    "id": "2b1419885525557b",
+    "title": "Subnautica 2 - Official Tar Trek Update Trailer",
+    "url": "https://www.youtube.com/watch?v=bvI8BwXj_5w",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-11-29T17:55:34+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer"
+    ],
+    "viral_score": 71.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 10.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/bvI8BwXj_5w/hqdefault.jpg"
+  },
+  {
+    "id": "7dbb2bcb0b6d13cd",
+    "title": "Fatal Fury: City of the Wolves x Tekken 8 - Official Reina Trailer 2",
+    "url": "https://www.youtube.com/watch?v=vHs-0zfMiEU",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-11-29T16:06:55+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer",
+      "ps5",
+      "xbox"
+    ],
+    "viral_score": 71.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 10.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/vHs-0zfMiEU/hqdefault.jpg"
+  },
+  {
+    "id": "f1d8641b21e04964",
+    "title": "Memoria Rhapsody - Official Announcement Trailer",
+    "url": "https://www.youtube.com/watch?v=zMRXy1fWGRY",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-11-29T16:00:12+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer"
+    ],
+    "viral_score": 71.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 10.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/zMRXy1fWGRY/hqdefault.jpg"
   },
   {
     "id": "774cd3161eb8789e",
