@@ -133,32 +133,6 @@
     "thumbnail": "https://i.ytimg.com/vi/e57hN0_K4Rc/hqdefault.jpg"
   },
   {
-    "id": "4ad2d3ce3b6880ed",
-    "title": "GTA 6 Has The Best Public Transit In Video Game History",
-    "url": "https://www.youtube.com/watch?v=UvwBy38kaq0",
-    "platform": "youtube",
-    "author": "GameSpot",
-    "source_name": "GameSpot",
-    "published_at": "2026-12-05T01:00:27+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "gta 6",
-      "rockstar"
-    ],
-    "viral_score": 79.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 23.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 10.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
-    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/UvwBy38kaq0/hqdefault.jpg"
-  },
-  {
     "id": "d2e22a1be6fa7fca",
     "title": "Sandcastle - Official Release Date Trailer | Wholesome Snack 2026",
     "url": "https://www.youtube.com/watch?v=TgN45rHZLYk",
@@ -185,31 +159,6 @@
     "thumbnail": "https://i.ytimg.com/vi/TgN45rHZLYk/hqdefault.jpg"
   },
   {
-    "id": "d5e855d5d1e5dac3",
-    "title": "Another 99 Incredible Little Details in GTA 6",
-    "url": "https://www.youtube.com/watch?v=dLp722-owFg",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-05T15:00:10+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "gta 6"
-    ],
-    "viral_score": 76.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 15.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
-    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/dLp722-owFg/hqdefault.jpg"
-  },
-  {
     "id": "904e5a38f2fb515c",
     "title": "Phantom Blade Zero - Official PS5 Pro Features Trailer",
     "url": "https://www.youtube.com/watch?v=XlVPR-7W524",
@@ -234,6 +183,32 @@
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
     "thumbnail": "https://i.ytimg.com/vi/XlVPR-7W524/hqdefault.jpg"
+  },
+  {
+    "id": "4ad2d3ce3b6880ed",
+    "title": "GTA 6 Has The Best Public Transit In Video Game History",
+    "url": "https://www.youtube.com/watch?v=UvwBy38kaq0",
+    "platform": "youtube",
+    "author": "GameSpot",
+    "source_name": "GameSpot",
+    "published_at": "2026-12-05T01:00:27+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "gta 6",
+      "rockstar"
+    ],
+    "viral_score": 74.2,
+    "score_breakdown": {
+      "recency": 20.0,
+      "keyword_impact": 23.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 10.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
+    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/UvwBy38kaq0/hqdefault.jpg"
   },
   {
     "id": "95d6b26e5c36571b",
@@ -366,6 +341,32 @@
     "thumbnail": "https://i.ytimg.com/vi/O8ZXPnHc_0s/hqdefault.jpg"
   },
   {
+    "id": "a949f718bd4f5aa1",
+    "title": "Another Day in Leonida - Leonida Man: Chapter 1",
+    "url": "https://www.youtube.com/shorts/y_3vNy7xXLg",
+    "platform": "youtube",
+    "author": "GameSpot",
+    "source_name": "GameSpot",
+    "published_at": "2026-12-05T22:00:27+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "jason",
+      "leonida"
+    ],
+    "viral_score": 69.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 13.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 10.0
+    },
+    "priority_level": "MEDIUM",
+    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
+    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/y_3vNy7xXLg/hqdefault.jpg"
+  },
+  {
     "id": "0d0296a719bba755",
     "title": "FINAL FANTASY XIV: Evercold - Official Benchmark Reveal Trailer",
     "url": "https://www.youtube.com/watch?v=YdrIO3uDzf0",
@@ -414,31 +415,5 @@
     "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
     "status": "analyzed",
     "thumbnail": "https://i.ytimg.com/vi/3LaHbNH0k80/hqdefault.jpg"
-  },
-  {
-    "id": "1b41cced822852ba",
-    "title": "Stranger Than Heaven - Act 3: Minami Story Overview Trailer",
-    "url": "https://www.youtube.com/watch?v=fag-0VlYwMU",
-    "platform": "youtube",
-    "author": "GameSpot",
-    "source_name": "GameSpot",
-    "published_at": "2026-12-03T14:14:07+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer",
-      "gameplay"
-    ],
-    "viral_score": 66.2,
-    "score_breakdown": {
-      "recency": 20.0,
-      "keyword_impact": 10.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "MEDIUM",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/fag-0VlYwMU/hqdefault.jpg"
   }
 ]
