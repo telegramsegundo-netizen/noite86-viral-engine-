@@ -1,16 +1,17 @@
 [
   {
-    "id": "1f8494dbf76d0694",
-    "title": "Static Hour - Official Gameplay Trailer | Women Led Games Showcase 2026",
-    "url": "https://www.youtube.com/watch?v=1FWECFMLNWc",
+    "id": "534f3a0a8fa59326",
+    "title": "Stage Tour - Official 'Next Big Thing' Trailer",
+    "url": "https://www.youtube.com/watch?v=LRvFZYpdKiY",
     "platform": "youtube",
     "author": "IGN",
     "source_name": "IGN Games Feed",
-    "published_at": "2026-12-10T01:30:17+00:00",
+    "published_at": "2026-12-11T00:03:16+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
       "trailer",
-      "gameplay"
+      "ps5",
+      "xbox"
     ],
     "viral_score": 79.2,
     "score_breakdown": {
@@ -23,7 +24,60 @@
     "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/1FWECFMLNWc/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/LRvFZYpdKiY/hqdefault.jpg"
+  },
+  {
+    "id": "21f222cf194ae1e4",
+    "title": "C2135 - Official Reveal Trailer | The Game Awards 2026",
+    "url": "https://www.youtube.com/watch?v=Ogp9ZqSFBOE",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-11T00:44:12+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer",
+      "map",
+      "open world"
+    ],
+    "viral_score": 78.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 17.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/Ogp9ZqSFBOE/hqdefault.jpg"
+  },
+  {
+    "id": "52c4fe01932a7afd",
+    "title": "Besiege Together - Official Reveal Trailer | The Game Awards 2026",
+    "url": "https://www.youtube.com/watch?v=0aXk5Bj5ISY",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-11T00:46:22+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer",
+      "physics"
+    ],
+    "viral_score": 77.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 16.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/0aXk5Bj5ISY/hqdefault.jpg"
   },
   {
     "id": "aa0022f8ca9b514a",
@@ -79,63 +133,13 @@
     "thumbnail": "https://i.ytimg.com/vi/yIItTcpH0Hc/hqdefault.jpg"
   },
   {
-    "id": "ef07016ed9632c3f",
-    "title": "Secret ways to boost your stats in GTA 6",
-    "url": "https://www.youtube.com/shorts/bur_PxttQTc",
+    "id": "175ab09befeaff10",
+    "title": "War Thunder - Official 'Spectre 35' Update Trailer",
+    "url": "https://www.youtube.com/watch?v=tgZJF6JlZUE",
     "platform": "youtube",
     "author": "IGN",
     "source_name": "IGN Games Feed",
-    "published_at": "2026-12-10T02:09:27+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "gta 6"
-    ],
-    "viral_score": 71.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 15.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 10.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
-    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/bur_PxttQTc/hqdefault.jpg"
-  },
-  {
-    "id": "040774cd12f9b623",
-    "title": "GTA 5 players should have noticed this in GTA 6",
-    "url": "https://www.youtube.com/shorts/Mo1okpBhlNo",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-10T02:08:35+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "gta 6"
-    ],
-    "viral_score": 71.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 15.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 10.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
-    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/Mo1okpBhlNo/hqdefault.jpg"
-  },
-  {
-    "id": "4ab9695db23902d3",
-    "title": "Dispatch - Official Mobile Launch Trailer",
-    "url": "https://www.youtube.com/watch?v=djKKnziBqYA",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-10T02:00:26+00:00",
+    "published_at": "2026-12-10T23:00:13+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
       "trailer",
@@ -153,16 +157,16 @@
     "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/djKKnziBqYA/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/tgZJF6JlZUE/hqdefault.jpg"
   },
   {
-    "id": "4662b94fcce74354",
-    "title": "Koshmar: The Last Reverie - Official Playtest Launch Trailer | Women Led Games Showcase 2026",
-    "url": "https://www.youtube.com/watch?v=z_Ji9uuJqpY",
+    "id": "24e332ebb5241837",
+    "title": "Wreckfest 2 - Official Content Update 10 Launch Trailer",
+    "url": "https://www.youtube.com/watch?v=L2hPwBG8vhQ",
     "platform": "youtube",
     "author": "IGN",
     "source_name": "IGN Games Feed",
-    "published_at": "2026-12-10T01:30:25+00:00",
+    "published_at": "2026-12-10T22:00:20+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
       "trailer"
@@ -178,7 +182,84 @@
     "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/z_Ji9uuJqpY/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/L2hPwBG8vhQ/hqdefault.jpg"
+  },
+  {
+    "id": "a61b9c9d778fea1a",
+    "title": "Bloodaxe - Official Trailer (2027) Xavier Molyneux, Jessica Madsen",
+    "url": "https://www.youtube.com/watch?v=A1rrMArxDXw",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-10T21:00:31+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer"
+    ],
+    "viral_score": 71.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 10.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/A1rrMArxDXw/hqdefault.jpg"
+  },
+  {
+    "id": "e52a8eba0a47fd60",
+    "title": "Frostpunk 2: The Surge - Official Overview Trailer",
+    "url": "https://www.youtube.com/watch?v=ReYu_XdYDW0",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-10T20:00:19+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer",
+      "ps5",
+      "xbox"
+    ],
+    "viral_score": 71.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 10.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/ReYu_XdYDW0/hqdefault.jpg"
+  },
+  {
+    "id": "5f25a1427689a855",
+    "title": "Minecraft x Shrek - Official DLC Trailer",
+    "url": "https://www.youtube.com/watch?v=UWBpaCuAodo",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-10T19:47:57+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer"
+    ],
+    "viral_score": 71.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 10.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/UWBpaCuAodo/hqdefault.jpg"
   },
   {
     "id": "f1ca206e44405fed",
@@ -206,6 +287,31 @@
     "thumbnail": "https://i.ytimg.com/vi/CFy1IkjqCis/hqdefault.jpg"
   },
   {
+    "id": "0277efafd9c75bee",
+    "title": "I Forgot How Much I Missed Games Like This",
+    "url": "https://www.youtube.com/watch?v=z8AaYSWPUfo",
+    "platform": "youtube",
+    "author": "GameSpot",
+    "source_name": "GameSpot",
+    "published_at": "2026-12-10T17:00:28+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "gameplay"
+    ],
+    "viral_score": 64.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 8.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 10.0
+    },
+    "priority_level": "MEDIUM",
+    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
+    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/z8AaYSWPUfo/hqdefault.jpg"
+  },
+  {
     "id": "741741e308c893d8",
     "title": "Scooter VS Tree - Leonida Man: Chapter 1",
     "url": "https://www.youtube.com/shorts/RQ1hlRR5a6Q",
@@ -218,9 +324,9 @@
       "jason",
       "leonida"
     ],
-    "viral_score": 64.2,
+    "viral_score": 59.2,
     "score_breakdown": {
-      "recency": 20.0,
+      "recency": 15.0,
       "keyword_impact": 13.0,
       "source_authority": 21.25,
       "brazilian_fit": 10.0
@@ -258,55 +364,29 @@
     "thumbnail": "https://i.ytimg.com/vi/jASZsQWORSI/hqdefault.jpg"
   },
   {
-    "id": "472fb52b95952565",
-    "title": "Double Fisting Six Packs - Leonida Man: Chapter 1",
-    "url": "https://www.youtube.com/shorts/cc8c8FjwxEw",
+    "id": "96c69bc607ad158c",
+    "title": "The Game Awards 2026 Livestream",
+    "url": "https://www.youtube.com/watch?v=kJ6KhKotfuc",
     "platform": "youtube",
     "author": "GameSpot",
     "source_name": "GameSpot",
-    "published_at": "2026-12-06T15:00:05+00:00",
+    "published_at": "2026-12-03T22:12:04+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
-      "jason",
-      "leonida"
+      "gta 6",
+      "trailer"
     ],
-    "viral_score": 59.2,
+    "viral_score": 41.2,
     "score_breakdown": {
-      "recency": 15.0,
-      "keyword_impact": 13.0,
+      "recency": 10.0,
+      "keyword_impact": 0.0,
       "source_authority": 21.25,
       "brazilian_fit": 10.0
     },
-    "priority_level": "MEDIUM",
+    "priority_level": "LOW",
     "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
     "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/cc8c8FjwxEw/hqdefault.jpg"
-  },
-  {
-    "id": "a949f718bd4f5aa1",
-    "title": "Another Day in Leonida - Leonida Man: Chapter 1",
-    "url": "https://www.youtube.com/shorts/y_3vNy7xXLg",
-    "platform": "youtube",
-    "author": "GameSpot",
-    "source_name": "GameSpot",
-    "published_at": "2026-12-05T22:00:27+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "jason",
-      "leonida"
-    ],
-    "viral_score": 59.2,
-    "score_breakdown": {
-      "recency": 15.0,
-      "keyword_impact": 13.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 10.0
-    },
-    "priority_level": "MEDIUM",
-    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
-    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/y_3vNy7xXLg/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/kJ6KhKotfuc/hqdefault.jpg"
   }
 ]
