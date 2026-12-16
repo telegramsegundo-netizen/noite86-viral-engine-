@@ -1,31 +1,5 @@
 [
   {
-    "id": "b3e62333b4a80b92",
-    "title": "ANANTA Gameplay Trailer Breakdown & Burning Questions",
-    "url": "https://www.youtube.com/watch?v=-36fS2_ESJA",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-15T21:00:17+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer",
-      "gameplay"
-    ],
-    "viral_score": 79.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 18.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/-36fS2_ESJA/hqdefault.jpg"
-  },
-  {
     "id": "9ba1d88e681610ef",
     "title": "Exodus - Official 'Salt: Until the Tide Returns' Cinematic Trailer",
     "url": "https://www.youtube.com/watch?v=SII_4or5cRQ",
@@ -50,32 +24,6 @@
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
     "thumbnail": "https://i.ytimg.com/vi/SII_4or5cRQ/hqdefault.jpg"
-  },
-  {
-    "id": "176711179a0b7e8a",
-    "title": "Marvel Tokon: Fighting Souls - Official Doom, The Conqueror! Trailer",
-    "url": "https://www.youtube.com/watch?v=hg8QTEOByds",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-15T20:00:08+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer",
-      "ps5"
-    ],
-    "viral_score": 75.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 14.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/hg8QTEOByds/hqdefault.jpg"
   },
   {
     "id": "78fca8b6ae3fc556",
@@ -129,6 +77,31 @@
     "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
     "status": "analyzed",
     "thumbnail": "https://i.ytimg.com/vi/GAXaYAIV_34/hqdefault.jpg"
+  },
+  {
+    "id": "a498422d9650acb7",
+    "title": "Battlefield Rats - Official Announcement Trailer",
+    "url": "https://www.youtube.com/watch?v=aY7KM15vvrw",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-16T02:00:15+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer"
+    ],
+    "viral_score": 71.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 10.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/aY7KM15vvrw/hqdefault.jpg"
   },
   {
     "id": "65dcdb1dca2394ca",
