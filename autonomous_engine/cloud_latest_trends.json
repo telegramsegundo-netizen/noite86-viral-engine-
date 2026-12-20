@@ -54,6 +54,33 @@
     "thumbnail": "https://i.ytimg.com/vi/g2Ncvdtuqpg/hqdefault.jpg"
   },
   {
+    "id": "566524c11a55d786",
+    "title": "Avatar Legends: The Fighting Game - Official Tagah Character Trailer",
+    "url": "https://www.youtube.com/watch?v=2NNMAkVn5Xs",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-20T00:30:13+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer",
+      "ps5",
+      "xbox"
+    ],
+    "viral_score": 79.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 18.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/2NNMAkVn5Xs/hqdefault.jpg"
+  },
+  {
     "id": "225e98969787e461",
     "title": "Is GTA 6 10 Years Ahead of Every Other Game? - Review Crew Clips",
     "url": "https://www.youtube.com/watch?v=IBozFeBhAJ0",
@@ -133,31 +160,6 @@
     "thumbnail": "https://i.ytimg.com/vi/kYxUA-uImec/hqdefault.jpg"
   },
   {
-    "id": "4807f4ff9b28cf1b",
-    "title": "Dead As Disco - Official Winter Lights Update Trailer",
-    "url": "https://www.youtube.com/watch?v=NZOVZOH_6g0",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-19T00:00:06+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer"
-    ],
-    "viral_score": 71.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 10.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/NZOVZOH_6g0/hqdefault.jpg"
-  },
-  {
     "id": "ac742317b0875bdd",
     "title": "Jason has Poor Aim - Leonida Man: Chapter 3",
     "url": "https://www.youtube.com/shorts/34bTmjBDt-k",
@@ -234,6 +236,31 @@
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
     "thumbnail": "https://i.ytimg.com/vi/SiCD3Q-eJnk/hqdefault.jpg"
+  },
+  {
+    "id": "4807f4ff9b28cf1b",
+    "title": "Dead As Disco - Official Winter Lights Update Trailer",
+    "url": "https://www.youtube.com/watch?v=NZOVZOH_6g0",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-19T00:00:06+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer"
+    ],
+    "viral_score": 66.2,
+    "score_breakdown": {
+      "recency": 20.0,
+      "keyword_impact": 10.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "MEDIUM",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/NZOVZOH_6g0/hqdefault.jpg"
   },
   {
     "id": "8000b30301a10e3f",
