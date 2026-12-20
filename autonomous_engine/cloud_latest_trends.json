@@ -107,13 +107,13 @@
     "thumbnail": "https://i.ytimg.com/vi/IBozFeBhAJ0/hqdefault.jpg"
   },
   {
-    "id": "b837036d35c49b54",
-    "title": "Did GTA 6 Just Break AAA Gaming Forever? | Review Crew",
-    "url": "https://www.youtube.com/watch?v=DfTLhPctojM",
+    "id": "fff835563e71072c",
+    "title": "GTA 6's Mandy Reacts to Mandy Memes",
+    "url": "https://www.youtube.com/watch?v=rqqjFbg5oow",
     "platform": "youtube",
     "author": "IGN",
     "source_name": "IGN Games Feed",
-    "published_at": "2026-12-19T14:15:10+00:00",
+    "published_at": "2026-12-20T11:00:08+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
       "gta 6"
@@ -129,35 +129,7 @@
     "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
     "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/DfTLhPctojM/hqdefault.jpg"
-  },
-  {
-    "id": "5af15fed2c3625ec",
-    "title": "GTA 6: 10 Things You Missed Because of Your Choices",
-    "url": "https://www.youtube.com/watch?v=kYxUA-uImec",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-19T14:00:13+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "gta 6",
-      "jason",
-      "map",
-      "gameplay"
-    ],
-    "viral_score": 71.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 15.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 10.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
-    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/kYxUA-uImec/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/rqqjFbg5oow/hqdefault.jpg"
   },
   {
     "id": "ac742317b0875bdd",
@@ -236,6 +208,59 @@
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
     "thumbnail": "https://i.ytimg.com/vi/SiCD3Q-eJnk/hqdefault.jpg"
+  },
+  {
+    "id": "b837036d35c49b54",
+    "title": "Did GTA 6 Just Break AAA Gaming Forever? | Review Crew",
+    "url": "https://www.youtube.com/watch?v=DfTLhPctojM",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-19T14:15:10+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "gta 6"
+    ],
+    "viral_score": 66.2,
+    "score_breakdown": {
+      "recency": 20.0,
+      "keyword_impact": 15.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 10.0
+    },
+    "priority_level": "MEDIUM",
+    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
+    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/DfTLhPctojM/hqdefault.jpg"
+  },
+  {
+    "id": "5af15fed2c3625ec",
+    "title": "GTA 6: 10 Things You Missed Because of Your Choices",
+    "url": "https://www.youtube.com/watch?v=kYxUA-uImec",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-19T14:00:13+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "gta 6",
+      "jason",
+      "map",
+      "gameplay"
+    ],
+    "viral_score": 66.2,
+    "score_breakdown": {
+      "recency": 20.0,
+      "keyword_impact": 15.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 10.0
+    },
+    "priority_level": "MEDIUM",
+    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
+    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/kYxUA-uImec/hqdefault.jpg"
   },
   {
     "id": "8000b30301a10e3f",
