@@ -1,32 +1,5 @@
 [
   {
-    "id": "d55340c21878862b",
-    "title": "Steel Bounty - Official Early Access Release Date Teaser Trailer",
-    "url": "https://www.youtube.com/watch?v=FWCat-9bwQM",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-21T19:00:10+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer",
-      "gameplay",
-      "release date"
-    ],
-    "viral_score": 86.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 25.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/FWCat-9bwQM/hqdefault.jpg"
-  },
-  {
     "id": "a47fedf1b050a528",
     "title": "First Person Fighter Jet Gameplay In GTA 6",
     "url": "https://www.youtube.com/watch?v=Bqhfya3a9vI",
@@ -54,13 +27,13 @@
     "thumbnail": "https://i.ytimg.com/vi/Bqhfya3a9vI/hqdefault.jpg"
   },
   {
-    "id": "c3f81738822b5eef",
-    "title": "Godzilla: Destroy All Monsters Melee Remastered - Official Accolade Trailer",
-    "url": "https://www.youtube.com/watch?v=rCrxsnYVApM",
+    "id": "a375f694a6f21f8c",
+    "title": "Pragmata - Official Cup Noodles Pack Trailer",
+    "url": "https://www.youtube.com/watch?v=gLswxlE4pnY",
     "platform": "youtube",
     "author": "IGN",
     "source_name": "IGN Games Feed",
-    "published_at": "2026-12-21T23:00:12+00:00",
+    "published_at": "2026-12-22T16:30:15+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
       "trailer",
@@ -78,7 +51,7 @@
     "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/rCrxsnYVApM/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/gLswxlE4pnY/hqdefault.jpg"
   },
   {
     "id": "50029c6b9effe6e4",
@@ -108,6 +81,31 @@
     "thumbnail": "https://i.ytimg.com/vi/g2Ncvdtuqpg/hqdefault.jpg"
   },
   {
+    "id": "604dfe8254d9bb06",
+    "title": "GameSpot's Top 10 Games of 2026",
+    "url": "https://www.youtube.com/watch?v=cNB9CcrSBd0",
+    "platform": "youtube",
+    "author": "GameSpot",
+    "source_name": "GameSpot",
+    "published_at": "2026-12-22T16:00:27+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "gta 6"
+    ],
+    "viral_score": 76.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 15.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
+    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/cNB9CcrSBd0/hqdefault.jpg"
+  },
+  {
     "id": "66310dec92484e01",
     "title": "The Slap - Leonida Map: Chapter 3",
     "url": "https://www.youtube.com/shorts/9bDuVasIHKo",
@@ -135,16 +133,18 @@
     "thumbnail": "https://i.ytimg.com/vi/9bDuVasIHKo/hqdefault.jpg"
   },
   {
-    "id": "92098542c60d259d",
-    "title": "Lexie Shoaibi (Mandy in GTA 6) didn't know she was in GTA 6 while filming GTA 6. #gta6 #mandy #ign",
-    "url": "https://www.youtube.com/shorts/GQvcdDW-M_4",
+    "id": "eb9aa0ffafced9ed",
+    "title": "Fable Is Returning at the Best Possible Moment After GTA 6",
+    "url": "https://www.youtube.com/watch?v=A72vxiqfx-o",
     "platform": "youtube",
     "author": "IGN",
     "source_name": "IGN Games Feed",
-    "published_at": "2026-12-21T23:38:15+00:00",
+    "published_at": "2026-12-22T17:00:28+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
-      "gta 6"
+      "gta 6",
+      "rockstar",
+      "xbox"
     ],
     "viral_score": 71.2,
     "score_breakdown": {
@@ -157,16 +157,16 @@
     "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
     "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/GQvcdDW-M_4/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/A72vxiqfx-o/hqdefault.jpg"
   },
   {
-    "id": "877edd3d9ef436ad",
-    "title": "Not Alone - Official Final Trailer (2027) Timothée Chalamet, Selena Gomez, Diane Morgan",
-    "url": "https://www.youtube.com/watch?v=hwiIG7dgICw",
+    "id": "cc9a52dd3b8782cb",
+    "title": "YAHAHA! You've found the trailer for the The Legend of Zelda movie!",
+    "url": "https://www.youtube.com/shorts/xP35NW4-Cug",
     "platform": "youtube",
     "author": "IGN",
     "source_name": "IGN Games Feed",
-    "published_at": "2026-12-21T22:00:18+00:00",
+    "published_at": "2026-12-22T14:46:06+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
       "trailer"
@@ -182,16 +182,16 @@
     "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/hwiIG7dgICw/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/xP35NW4-Cug/hqdefault.jpg"
   },
   {
-    "id": "977c5a87db42853e",
-    "title": "Fortnite - Official A Holiday Special ft. Kim Kardashian Trailer",
-    "url": "https://www.youtube.com/watch?v=YlEPVd2GIDo",
+    "id": "9c3a7d5d7648fc08",
+    "title": "The Legend of Zelda Movie - Official Trailer (2027)",
+    "url": "https://www.youtube.com/watch?v=FnahrPO4Mnk",
     "platform": "youtube",
     "author": "IGN",
     "source_name": "IGN Games Feed",
-    "published_at": "2026-12-21T21:00:05+00:00",
+    "published_at": "2026-12-22T14:19:47+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
       "trailer"
@@ -207,83 +207,7 @@
     "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/YlEPVd2GIDo/hqdefault.jpg"
-  },
-  {
-    "id": "6d4f67686e644b52",
-    "title": "The Doom Slayer is coming to Rainbow Six Siege! #rainbow6siege #doom #doomguy #rainbow6 #trailer",
-    "url": "https://www.youtube.com/shorts/Ol_4Wql4ve0",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-21T20:01:36+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer"
-    ],
-    "viral_score": 71.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 10.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/Ol_4Wql4ve0/hqdefault.jpg"
-  },
-  {
-    "id": "1780975ad8253c44",
-    "title": "Rainbow Six Siege x Doom: Official Teaser Trailer",
-    "url": "https://www.youtube.com/watch?v=1DIk-AHV9As",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-21T20:00:12+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer"
-    ],
-    "viral_score": 71.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 10.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/1DIk-AHV9As/hqdefault.jpg"
-  },
-  {
-    "id": "cf30c87a66ba2568",
-    "title": "Squadron 42 | Official Release Date Reveal Trailer",
-    "url": "https://www.youtube.com/watch?v=SiCD3Q-eJnk",
-    "platform": "youtube",
-    "author": "GameSpot",
-    "source_name": "GameSpot",
-    "published_at": "2026-12-16T16:29:21+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer",
-      "release date"
-    ],
-    "viral_score": 68.2,
-    "score_breakdown": {
-      "recency": 15.0,
-      "keyword_impact": 17.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "MEDIUM",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/SiCD3Q-eJnk/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/FnahrPO4Mnk/hqdefault.jpg"
   },
   {
     "id": "2dfe351351ddec34",
@@ -338,56 +262,6 @@
     "thumbnail": "https://i.ytimg.com/vi/34bTmjBDt-k/hqdefault.jpg"
   },
   {
-    "id": "672c80f14883613c",
-    "title": "Physical Media Sales Are the Highest They've Been in Years - IGN Daily Fix",
-    "url": "https://www.youtube.com/watch?v=yu8ZgOXIbBQ",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-22T00:26:18+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "ps5"
-    ],
-    "viral_score": 60.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 4.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 10.0
-    },
-    "priority_level": "MEDIUM",
-    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
-    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/yu8ZgOXIbBQ/hqdefault.jpg"
-  },
-  {
-    "id": "cd0274d87f0ded4c",
-    "title": "Professor Layton and the New World of Steam Review",
-    "url": "https://www.youtube.com/watch?v=--5VYfTF7Kg",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-22T00:05:35+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "ps5"
-    ],
-    "viral_score": 60.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 4.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 10.0
-    },
-    "priority_level": "MEDIUM",
-    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
-    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/--5VYfTF7Kg/hqdefault.jpg"
-  },
-  {
     "id": "2db93905807f7a9d",
     "title": "Mega Man Anniversary Special Livestream",
     "url": "https://www.youtube.com/watch?v=1F0bHClG8kA",
@@ -414,30 +288,55 @@
     "thumbnail": "https://i.ytimg.com/vi/1F0bHClG8kA/hqdefault.jpg"
   },
   {
-    "id": "da5a49b8a3169119",
-    "title": "50 Things You Still Didn’t Know In Grand Theft Auto 6",
-    "url": "https://www.youtube.com/watch?v=hAX4azj4sP8",
+    "id": "6d4dc7b21eb4f64a",
+    "title": "Tomb Raider: Legacy of Atlantis - Official The Narrative Layer Behind the Scenes Clip",
+    "url": "https://www.youtube.com/watch?v=8fI0DYtT_HA",
     "platform": "youtube",
-    "author": "GameSpot",
-    "source_name": "GameSpot",
-    "published_at": "2026-12-16T22:00:16+00:00",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-22T15:30:19+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
-      "lucia",
-      "jason",
-      "leak"
+      "gameplay",
+      "ps5",
+      "xbox"
     ],
-    "viral_score": 46.2,
+    "viral_score": 56.2,
     "score_breakdown": {
-      "recency": 15.0,
+      "recency": 25.0,
       "keyword_impact": 0.0,
       "source_authority": 21.25,
       "brazilian_fit": 10.0
     },
-    "priority_level": "LOW",
+    "priority_level": "MEDIUM",
     "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
     "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/hAX4azj4sP8/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/8fI0DYtT_HA/hqdefault.jpg"
+  },
+  {
+    "id": "5768f83341844848",
+    "title": "The Legend of Zelda (Movie) Direct Live Watch Party",
+    "url": "https://www.youtube.com/watch?v=xfwO_gGsdIs",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-22T14:45:18+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer"
+    ],
+    "viral_score": 56.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 0.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 10.0
+    },
+    "priority_level": "MEDIUM",
+    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
+    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/xfwO_gGsdIs/hqdefault.jpg"
   }
 ]
