@@ -54,6 +54,33 @@
     "thumbnail": "https://i.ytimg.com/vi/Bqhfya3a9vI/hqdefault.jpg"
   },
   {
+    "id": "c3f81738822b5eef",
+    "title": "Godzilla: Destroy All Monsters Melee Remastered - Official Accolade Trailer",
+    "url": "https://www.youtube.com/watch?v=rCrxsnYVApM",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-21T23:00:12+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer",
+      "ps5",
+      "xbox"
+    ],
+    "viral_score": 79.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 18.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/rCrxsnYVApM/hqdefault.jpg"
+  },
+  {
     "id": "50029c6b9effe6e4",
     "title": "Jason Takes on the Military in GTA 6 - Leonida Man: Chapter 3",
     "url": "https://www.youtube.com/watch?v=g2Ncvdtuqpg",
@@ -81,31 +108,6 @@
     "thumbnail": "https://i.ytimg.com/vi/g2Ncvdtuqpg/hqdefault.jpg"
   },
   {
-    "id": "b41d49f39f2cc80b",
-    "title": "Car Expert Reacts to GTA 6's Insanely Detailed Cars",
-    "url": "https://www.youtube.com/watch?v=cVNL2LtE8dI",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-21T15:30:04+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "gta 6"
-    ],
-    "viral_score": 76.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 15.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Física automotiva e customização dos carros anos 80 em Vice City.",
-    "suggested_hook_pt": "🚗 OS CARROS DE GTA 6 TÃO COM UMA FÍSICA ABSURDA! Se liga nesse detalhe!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/cVNL2LtE8dI/hqdefault.jpg"
-  },
-  {
     "id": "66310dec92484e01",
     "title": "The Slap - Leonida Map: Chapter 3",
     "url": "https://www.youtube.com/shorts/9bDuVasIHKo",
@@ -131,6 +133,81 @@
     "suggested_hook_pt": "🗺️ O MAPA DE VICE CITY TÁ SURREAL! Olha essa comparação com o GTA 5!",
     "status": "analyzed",
     "thumbnail": "https://i.ytimg.com/vi/9bDuVasIHKo/hqdefault.jpg"
+  },
+  {
+    "id": "92098542c60d259d",
+    "title": "Lexie Shoaibi (Mandy in GTA 6) didn't know she was in GTA 6 while filming GTA 6. #gta6 #mandy #ign",
+    "url": "https://www.youtube.com/shorts/GQvcdDW-M_4",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-21T23:38:15+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "gta 6"
+    ],
+    "viral_score": 71.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 15.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 10.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
+    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/GQvcdDW-M_4/hqdefault.jpg"
+  },
+  {
+    "id": "877edd3d9ef436ad",
+    "title": "Not Alone - Official Final Trailer (2027) Timothée Chalamet, Selena Gomez, Diane Morgan",
+    "url": "https://www.youtube.com/watch?v=hwiIG7dgICw",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-21T22:00:18+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer"
+    ],
+    "viral_score": 71.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 10.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/hwiIG7dgICw/hqdefault.jpg"
+  },
+  {
+    "id": "977c5a87db42853e",
+    "title": "Fortnite - Official A Holiday Special ft. Kim Kardashian Trailer",
+    "url": "https://www.youtube.com/watch?v=YlEPVd2GIDo",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-21T21:00:05+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer"
+    ],
+    "viral_score": 71.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 10.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/YlEPVd2GIDo/hqdefault.jpg"
   },
   {
     "id": "6d4f67686e644b52",
@@ -183,59 +260,6 @@
     "thumbnail": "https://i.ytimg.com/vi/1DIk-AHV9As/hqdefault.jpg"
   },
   {
-    "id": "8f291012f355e0c2",
-    "title": "The Exorcist: Martyrs - Official Trailer #2 (2027) Scarlett Johansson, Jacobi Jupe, Sasha Calle",
-    "url": "https://www.youtube.com/watch?v=KE6pgnJ_i1Y",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-21T18:10:16+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "jason",
-      "trailer"
-    ],
-    "viral_score": 71.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 10.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/KE6pgnJ_i1Y/hqdefault.jpg"
-  },
-  {
-    "id": "3036e3839935b22d",
-    "title": "Avatar Legends: The Fighting Game - Official Patch 5 Features Trailer",
-    "url": "https://www.youtube.com/watch?v=o8kgLngdVaE",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-21T17:00:08+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer",
-      "ps5",
-      "xbox"
-    ],
-    "viral_score": 71.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 10.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/o8kgLngdVaE/hqdefault.jpg"
-  },
-  {
     "id": "cf30c87a66ba2568",
     "title": "Squadron 42 | Official Release Date Reveal Trailer",
     "url": "https://www.youtube.com/watch?v=SiCD3Q-eJnk",
@@ -260,31 +284,6 @@
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
     "thumbnail": "https://i.ytimg.com/vi/SiCD3Q-eJnk/hqdefault.jpg"
-  },
-  {
-    "id": "fff835563e71072c",
-    "title": "GTA 6's Mandy Reacts to Mandy Memes",
-    "url": "https://www.youtube.com/watch?v=rqqjFbg5oow",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-20T11:00:08+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "gta 6"
-    ],
-    "viral_score": 66.2,
-    "score_breakdown": {
-      "recency": 20.0,
-      "keyword_impact": 15.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 10.0
-    },
-    "priority_level": "MEDIUM",
-    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
-    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/rqqjFbg5oow/hqdefault.jpg"
   },
   {
     "id": "2dfe351351ddec34",
@@ -339,16 +338,16 @@
     "thumbnail": "https://i.ytimg.com/vi/34bTmjBDt-k/hqdefault.jpg"
   },
   {
-    "id": "fe12332518ab5436",
-    "title": "7 Harsh But Funny Punishments for Cheating in Games | Outside Xbox",
-    "url": "https://www.youtube.com/watch?v=5nOJrDiuyik",
+    "id": "672c80f14883613c",
+    "title": "Physical Media Sales Are the Highest They've Been in Years - IGN Daily Fix",
+    "url": "https://www.youtube.com/watch?v=yu8ZgOXIbBQ",
     "platform": "youtube",
     "author": "IGN",
     "source_name": "IGN Games Feed",
-    "published_at": "2026-12-21T15:30:07+00:00",
+    "published_at": "2026-12-22T00:26:18+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
-      "xbox"
+      "ps5"
     ],
     "viral_score": 60.2,
     "score_breakdown": {
@@ -361,7 +360,32 @@
     "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
     "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/5nOJrDiuyik/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/yu8ZgOXIbBQ/hqdefault.jpg"
+  },
+  {
+    "id": "cd0274d87f0ded4c",
+    "title": "Professor Layton and the New World of Steam Review",
+    "url": "https://www.youtube.com/watch?v=--5VYfTF7Kg",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-22T00:05:35+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "ps5"
+    ],
+    "viral_score": 60.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 4.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 10.0
+    },
+    "priority_level": "MEDIUM",
+    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
+    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/--5VYfTF7Kg/hqdefault.jpg"
   },
   {
     "id": "2db93905807f7a9d",
