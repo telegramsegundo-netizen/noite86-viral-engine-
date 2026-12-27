@@ -58,6 +58,40 @@
     "thumbnail": "https://i.ytimg.com/vi/qqYFmSd83Uc/hqdefault.jpg"
   },
   {
+    "id": "947f8821945e7d5e",
+    "title": "GTA 6: 25 More Secret Controls Rockstar Doesn't Tell You About",
+    "url": "https://www.youtube.com/watch?v=Qkk8ABW_Kj0",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-27T16:00:10+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "gta 6",
+      "rockstar games",
+      "rockstar",
+      "lucia",
+      "jason",
+      "gameplay",
+      "leonida",
+      "open world",
+      "ps5",
+      "xbox"
+    ],
+    "viral_score": 87.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 31.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 10.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
+    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/Qkk8ABW_Kj0/hqdefault.jpg"
+  },
+  {
     "id": "96124cf6cf460370",
     "title": "Muramasa: Revenant Blades - Official Kisuke Gameplay Trailer",
     "url": "https://www.youtube.com/watch?v=vEEavfVOvwA",
@@ -244,56 +278,6 @@
     "thumbnail": "https://i.ytimg.com/vi/WwBNnw9VaeA/hqdefault.jpg"
   },
   {
-    "id": "a29ac2eaa1c223a0",
-    "title": "GTA 6: Just Starting Out? Get These Powerful Weapons for FREE!",
-    "url": "https://www.youtube.com/watch?v=yWZjGpmnVic",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-26T17:00:32+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "gta 6"
-    ],
-    "viral_score": 71.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 15.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 10.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
-    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/yWZjGpmnVic/hqdefault.jpg"
-  },
-  {
-    "id": "ddd2b90fa075c131",
-    "title": "Villains - Exclusive Trailer (2027) Craig Fairbrass",
-    "url": "https://www.youtube.com/watch?v=C91GUTiiyGI",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-26T16:00:07+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer"
-    ],
-    "viral_score": 71.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 10.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/C91GUTiiyGI/hqdefault.jpg"
-  },
-  {
     "id": "604dfe8254d9bb06",
     "title": "GameSpot's Top 10 Games of 2026",
     "url": "https://www.youtube.com/watch?v=cNB9CcrSBd0",
@@ -317,5 +301,55 @@
     "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
     "status": "analyzed",
     "thumbnail": "https://i.ytimg.com/vi/cNB9CcrSBd0/hqdefault.jpg"
+  },
+  {
+    "id": "d01f5b620cdf6fe7",
+    "title": "What to Expect From Xbox in 2027",
+    "url": "https://www.youtube.com/watch?v=T5Log5497KY",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-27T17:00:12+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "xbox"
+    ],
+    "viral_score": 60.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 4.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 10.0
+    },
+    "priority_level": "MEDIUM",
+    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
+    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/T5Log5497KY/hqdefault.jpg"
+  },
+  {
+    "id": "eb4167d4a988313c",
+    "title": "Arknights: Endfield 2.0: Devs Address Factory Feedback, Rhodes Island Reunion & What’s Next",
+    "url": "https://www.youtube.com/watch?v=8HdpUSH0G6g",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-27T17:00:29+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "gameplay"
+    ],
+    "viral_score": 56.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 0.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 10.0
+    },
+    "priority_level": "MEDIUM",
+    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
+    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/8HdpUSH0G6g/hqdefault.jpg"
   }
 ]
