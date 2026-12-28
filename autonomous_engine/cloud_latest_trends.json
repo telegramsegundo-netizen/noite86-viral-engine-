@@ -134,6 +134,31 @@
     "thumbnail": "https://i.ytimg.com/vi/_yv8OZkBj5Q/hqdefault.jpg"
   },
   {
+    "id": "f5958aaea635102f",
+    "title": "Oswald - Official Trailer (2027) Ravi Cabot-Conyers, Mykal-Michelle Harris, Ryder Allen",
+    "url": "https://www.youtube.com/watch?v=VL90v2EOvYY",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-28T15:15:20+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer"
+    ],
+    "viral_score": 71.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 10.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/VL90v2EOvYY/hqdefault.jpg"
+  },
+  {
     "id": "9e625aef85bd4e71",
     "title": "The Wanted Man - Official Trailer (2027) Hugh Laurie",
     "url": "https://www.youtube.com/watch?v=Rl8Oqs2i9LI",
@@ -283,31 +308,6 @@
     "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
     "status": "analyzed",
     "thumbnail": "https://i.ytimg.com/vi/cNB9CcrSBd0/hqdefault.jpg"
-  },
-  {
-    "id": "d01f5b620cdf6fe7",
-    "title": "What to Expect From Xbox in 2027",
-    "url": "https://www.youtube.com/watch?v=T5Log5497KY",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-27T17:00:12+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "xbox"
-    ],
-    "viral_score": 60.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 4.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 10.0
-    },
-    "priority_level": "MEDIUM",
-    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
-    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/T5Log5497KY/hqdefault.jpg"
   },
   {
     "id": "eb4167d4a988313c",
