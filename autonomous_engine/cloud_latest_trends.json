@@ -14,9 +14,9 @@
       "jason",
       "leonida"
     ],
-    "viral_score": 86.2,
+    "viral_score": 81.2,
     "score_breakdown": {
-      "recency": 20.0,
+      "recency": 15.0,
       "keyword_impact": 35.0,
       "source_authority": 21.25,
       "brazilian_fit": 10.0
@@ -55,49 +55,21 @@
     "thumbnail": "https://i.ytimg.com/vi/-p8N8R7oFwc/hqdefault.jpg"
   },
   {
-    "id": "ef4f8e7534cead6f",
-    "title": "Zero Hour - Official Console Launch Trailer",
-    "url": "https://www.youtube.com/watch?v=i5247luilN8",
+    "id": "1eb1a988f2f71e80",
+    "title": "Strategos - Official 1.0 Release Date Trailer",
+    "url": "https://www.youtube.com/watch?v=Q9GKbzgcBRQ",
     "platform": "youtube",
     "author": "IGN",
     "source_name": "IGN Games Feed",
-    "published_at": "2026-12-28T21:00:35+00:00",
+    "published_at": "2026-12-29T18:17:09+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
       "trailer",
-      "ps5",
-      "xbox"
-    ],
-    "viral_score": 79.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 18.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/i5247luilN8/hqdefault.jpg"
-  },
-  {
-    "id": "f84f30470a53bffa",
-    "title": "Company of Heroes - Definitive Edition -- Official Release Date Trailer",
-    "url": "https://www.youtube.com/watch?v=pixgMHbGWF8",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-28T16:20:22+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer",
-      "gameplay",
       "release date"
     ],
-    "viral_score": 73.2,
+    "viral_score": 78.2,
     "score_breakdown": {
-      "recency": 20.0,
+      "recency": 25.0,
       "keyword_impact": 17.0,
       "source_authority": 21.25,
       "brazilian_fit": 15.0
@@ -106,7 +78,83 @@
     "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/pixgMHbGWF8/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/Q9GKbzgcBRQ/hqdefault.jpg"
+  },
+  {
+    "id": "d7f677b2b14c1890",
+    "title": "CarX Rally - Official Early Access Release Date Trailer",
+    "url": "https://www.youtube.com/watch?v=Q7tBCC9tW74",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-29T18:00:20+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer",
+      "release date"
+    ],
+    "viral_score": 78.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 17.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/Q7tBCC9tW74/hqdefault.jpg"
+  },
+  {
+    "id": "ed947d06738dc532",
+    "title": "Mobile Suit Gundam: Battle Operation 2 - Official Turn A Trailer",
+    "url": "https://www.youtube.com/watch?v=x56Y6Q2GnFI",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-29T21:00:25+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer"
+    ],
+    "viral_score": 71.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 10.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/x56Y6Q2GnFI/hqdefault.jpg"
+  },
+  {
+    "id": "16732702a00f33bd",
+    "title": "Mobile Suit Gundam: Battle Operation 2 - Official Turn X Trailer",
+    "url": "https://www.youtube.com/watch?v=CG067qRwmf4",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-29T20:00:12+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer"
+    ],
+    "viral_score": 71.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 10.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/CG067qRwmf4/hqdefault.jpg"
   },
   {
     "id": "6020c7eb255ae52c",
@@ -132,31 +180,6 @@
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
     "thumbnail": "https://i.ytimg.com/vi/um0l9MJTJ0Y/hqdefault.jpg"
-  },
-  {
-    "id": "09de0d5996a827e7",
-    "title": "Waterfall Dreams - Official Playtest Update Trailer",
-    "url": "https://www.youtube.com/watch?v=H93eSuA_gMo",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-28T19:30:00+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer"
-    ],
-    "viral_score": 71.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 10.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/H93eSuA_gMo/hqdefault.jpg"
   },
   {
     "id": "c93ee7f354c850b7",
@@ -232,30 +255,5 @@
     "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
     "status": "analyzed",
     "thumbnail": "https://i.ytimg.com/vi/4GXQ5roG8ak/hqdefault.jpg"
-  },
-  {
-    "id": "95c0714c0bbb3129",
-    "title": "What to Expect from PlayStation in 2027",
-    "url": "https://www.youtube.com/watch?v=43-dlCSGJ_Y",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-28T17:00:04+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "ps5"
-    ],
-    "viral_score": 55.2,
-    "score_breakdown": {
-      "recency": 20.0,
-      "keyword_impact": 4.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 10.0
-    },
-    "priority_level": "MEDIUM",
-    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
-    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/43-dlCSGJ_Y/hqdefault.jpg"
   }
 ]
