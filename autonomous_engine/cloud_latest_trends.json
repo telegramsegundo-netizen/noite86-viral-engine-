@@ -40,9 +40,9 @@
       "trailer",
       "release date"
     ],
-    "viral_score": 78.2,
+    "viral_score": 73.2,
     "score_breakdown": {
-      "recency": 25.0,
+      "recency": 20.0,
       "keyword_impact": 17.0,
       "source_authority": 21.25,
       "brazilian_fit": 15.0
@@ -66,9 +66,9 @@
       "trailer",
       "release date"
     ],
-    "viral_score": 78.2,
+    "viral_score": 73.2,
     "score_breakdown": {
-      "recency": 25.0,
+      "recency": 20.0,
       "keyword_impact": 17.0,
       "source_authority": 21.25,
       "brazilian_fit": 15.0
@@ -80,23 +80,48 @@
     "thumbnail": "https://i.ytimg.com/vi/Q7tBCC9tW74/hqdefault.jpg"
   },
   {
-    "id": "4a672c10ecc30bd9",
-    "title": "Persona 4 Revival - Official Costume Guide Trailer",
-    "url": "https://www.youtube.com/watch?v=-p8N8R7oFwc",
+    "id": "cecf607406cd26d7",
+    "title": "The Most Dateable Gaming Characters In 2026",
+    "url": "https://www.youtube.com/watch?v=iFpJ-1p4PYg",
+    "platform": "youtube",
+    "author": "GameSpot",
+    "source_name": "GameSpot",
+    "published_at": "2026-12-30T16:00:26+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "lucia",
+      "jason"
+    ],
+    "viral_score": 72.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 16.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 10.0
+    },
+    "priority_level": "HIGH",
+    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
+    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/iFpJ-1p4PYg/hqdefault.jpg"
+  },
+  {
+    "id": "0e40bb1533fcdcaf",
+    "title": "Vindictus: Defying Fate - Official Noctia Character Story Trailer",
+    "url": "https://www.youtube.com/watch?v=S-oVn2pPKI8",
     "platform": "youtube",
     "author": "IGN",
     "source_name": "IGN Games Feed",
-    "published_at": "2026-12-28T23:59:40+00:00",
+    "published_at": "2026-12-30T14:25:04+00:00",
     "license_category": "unauthorized",
     "niche_tags": [
       "trailer",
-      "ps5",
-      "xbox"
+      "ps5"
     ],
-    "viral_score": 74.2,
+    "viral_score": 71.2,
     "score_breakdown": {
-      "recency": 20.0,
-      "keyword_impact": 18.0,
+      "recency": 25.0,
+      "keyword_impact": 10.0,
       "source_authority": 21.25,
       "brazilian_fit": 15.0
     },
@@ -104,7 +129,7 @@
     "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/-p8N8R7oFwc/hqdefault.jpg"
+    "thumbnail": "https://i.ytimg.com/vi/S-oVn2pPKI8/hqdefault.jpg"
   },
   {
     "id": "ed947d06738dc532",
@@ -132,6 +157,31 @@
     "thumbnail": "https://i.ytimg.com/vi/x56Y6Q2GnFI/hqdefault.jpg"
   },
   {
+    "id": "405693ff3d6b48ae",
+    "title": "What to Expect from Nintendo in 2027",
+    "url": "https://www.youtube.com/watch?v=QOs4BZJ4-KM",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-30T17:00:27+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "map"
+    ],
+    "viral_score": 68.2,
+    "score_breakdown": {
+      "recency": 25.0,
+      "keyword_impact": 7.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "MEDIUM",
+    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
+    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/QOs4BZJ4-KM/hqdefault.jpg"
+  },
+  {
     "id": "16732702a00f33bd",
     "title": "Mobile Suit Gundam: Battle Operation 2 - Official Turn X Trailer",
     "url": "https://www.youtube.com/watch?v=CG067qRwmf4",
@@ -143,43 +193,18 @@
     "niche_tags": [
       "trailer"
     ],
-    "viral_score": 71.2,
+    "viral_score": 66.2,
     "score_breakdown": {
-      "recency": 25.0,
+      "recency": 20.0,
       "keyword_impact": 10.0,
       "source_authority": 21.25,
       "brazilian_fit": 15.0
     },
-    "priority_level": "HIGH",
+    "priority_level": "MEDIUM",
     "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
     "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
     "status": "analyzed",
     "thumbnail": "https://i.ytimg.com/vi/CG067qRwmf4/hqdefault.jpg"
-  },
-  {
-    "id": "6020c7eb255ae52c",
-    "title": "Jiaohun: Official Demo Launch Trailer",
-    "url": "https://www.youtube.com/watch?v=um0l9MJTJ0Y",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-29T14:15:26+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer"
-    ],
-    "viral_score": 71.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 10.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/um0l9MJTJ0Y/hqdefault.jpg"
   },
   {
     "id": "c93ee7f354c850b7",
@@ -218,9 +243,9 @@
     "niche_tags": [
       "xbox"
     ],
-    "viral_score": 60.2,
+    "viral_score": 55.2,
     "score_breakdown": {
-      "recency": 25.0,
+      "recency": 20.0,
       "keyword_impact": 4.0,
       "source_authority": 21.25,
       "brazilian_fit": 10.0
@@ -230,30 +255,5 @@
     "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
     "status": "analyzed",
     "thumbnail": "https://i.ytimg.com/vi/4GXQ5roG8ak/hqdefault.jpg"
-  },
-  {
-    "id": "2f003bcbcb863f96",
-    "title": "Undead States of America - Official Developer Gameplay Overview",
-    "url": "https://www.youtube.com/watch?v=n81WBvNTOqk",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-28T23:47:44+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "gameplay"
-    ],
-    "viral_score": 59.2,
-    "score_breakdown": {
-      "recency": 20.0,
-      "keyword_impact": 8.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 10.0
-    },
-    "priority_level": "MEDIUM",
-    "recommended_angle_br": "Curiosidade imperdível sobre a ambientação e tecnologia da nova era de Vice City.",
-    "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/n81WBvNTOqk/hqdefault.jpg"
   }
 ]
