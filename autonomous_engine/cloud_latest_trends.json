@@ -132,31 +132,6 @@
     "thumbnail": "https://i.ytimg.com/vi/S-oVn2pPKI8/hqdefault.jpg"
   },
   {
-    "id": "ed947d06738dc532",
-    "title": "Mobile Suit Gundam: Battle Operation 2 - Official Turn A Trailer",
-    "url": "https://www.youtube.com/watch?v=x56Y6Q2GnFI",
-    "platform": "youtube",
-    "author": "IGN",
-    "source_name": "IGN Games Feed",
-    "published_at": "2026-12-29T21:00:25+00:00",
-    "license_category": "unauthorized",
-    "niche_tags": [
-      "trailer"
-    ],
-    "viral_score": 71.2,
-    "score_breakdown": {
-      "recency": 25.0,
-      "keyword_impact": 10.0,
-      "source_authority": 21.25,
-      "brazilian_fit": 15.0
-    },
-    "priority_level": "HIGH",
-    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
-    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
-    "status": "analyzed",
-    "thumbnail": "https://i.ytimg.com/vi/x56Y6Q2GnFI/hqdefault.jpg"
-  },
-  {
     "id": "405693ff3d6b48ae",
     "title": "What to Expect from Nintendo in 2027",
     "url": "https://www.youtube.com/watch?v=QOs4BZJ4-KM",
@@ -180,6 +155,31 @@
     "suggested_hook_pt": "👀 SE LIGA NESSE DETALHE DE GTA 6 QUE QUASE NINGUÉM PERCEBEU!",
     "status": "analyzed",
     "thumbnail": "https://i.ytimg.com/vi/QOs4BZJ4-KM/hqdefault.jpg"
+  },
+  {
+    "id": "ed947d06738dc532",
+    "title": "Mobile Suit Gundam: Battle Operation 2 - Official Turn A Trailer",
+    "url": "https://www.youtube.com/watch?v=x56Y6Q2GnFI",
+    "platform": "youtube",
+    "author": "IGN",
+    "source_name": "IGN Games Feed",
+    "published_at": "2026-12-29T21:00:25+00:00",
+    "license_category": "unauthorized",
+    "niche_tags": [
+      "trailer"
+    ],
+    "viral_score": 66.2,
+    "score_breakdown": {
+      "recency": 20.0,
+      "keyword_impact": 10.0,
+      "source_authority": 21.25,
+      "brazilian_fit": 15.0
+    },
+    "priority_level": "MEDIUM",
+    "recommended_angle_br": "Análise quadro a quadro de novidades e detalhes ocultos no novo material de GTA 6.",
+    "suggested_hook_pt": "🚨 VOCÊ VIU ISSO?! Novo material oficial de GTA 6 revelou detalhes inacreditáveis!",
+    "status": "analyzed",
+    "thumbnail": "https://i.ytimg.com/vi/x56Y6Q2GnFI/hqdefault.jpg"
   },
   {
     "id": "16732702a00f33bd",
